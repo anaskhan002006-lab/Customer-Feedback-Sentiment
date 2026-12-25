@@ -1,0 +1,19 @@
+CUSTOMER FEEDBACK SENTIMENT ANALYSIS
+=============================================
+
+1. Positive reviews: 16,367 (90.04% of analyzed reviews).
+
+2. Neutral reviews: 1,040 (5.72% of analyzed reviews).
+
+3. Negative reviews: 770 (4.24% of analyzed reviews).
+
+4. 93.92% of rated reviews received 4 or 5 stars.
+
+5. 3.11% of rated reviews received 1 or 2 stars.
+
+6. Average customer review length is 37.82 words.
+
+7. Frequently mentioned customer words: will, time, delicious, added, easy.
+
+8. Text sentiment and rating sentiment agree for 81.14% of all reviews.
+
